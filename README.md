@@ -2,7 +2,7 @@
 
 ## Data & AI | Machine Learning | Generative AI
 
-This portfolio highlights two end-to-end projects covering **Machine Learning** and **Generative AI / Retrieval-Augmented Generation (RAG)**.
+This portfolio highlights two end-to-end projects covering Machine Learning and Generative AI / Retrieval-Augmented Generation (RAG).
 
 ---
 
@@ -18,15 +18,15 @@ The project covers the complete workflow from data preparation and exploratory a
 
 #### What I built
 
-- Prepared and analysed banking marketing data using **SQL, BigQuery and Python**.
+- Prepared and analysed banking marketing data using SQL, BigQuery and Python.
 - Performed exploratory data analysis to understand customer, campaign and target-variable characteristics.
-- Created a **leakage-safe modelling dataset**, separating information available at prediction time from information that could artificially inflate model performance.
-- Built a reproducible preprocessing and modelling pipeline using **scikit-learn**.
-- Developed and evaluated classification models, including **Logistic Regression**.
-- Explored hyperparameter tuning, including the regularisation parameter **C** and class weighting.
+- Created a leakage-safe modelling dataset, separating information available at prediction time from information that could artificially inflate model performance.
+- Built a reproducible preprocessing and modelling pipeline using scikit-learn.
+- Developed and evaluated classification models, including Logistic Regression.
+- Explored hyperparameter tuning, including the regularisation parameter C and class weighting.
 - Assessed model performance using appropriate classification metrics rather than relying solely on accuracy.
 - Used model outputs to understand which characteristics were associated with customer subscription behaviour.
-- Used **Git and GitHub** for version control and project documentation.
+- Used Git and GitHub for version control and project documentation.
 
 #### Key concepts demonstrated
 
@@ -51,8 +51,7 @@ Rather than treating modelling as simply fitting an algorithm, I considered:
 
 This reinforced that a technically sophisticated model is not automatically the best solution. Model choice and evaluation need to reflect the underlying problem and the decision the model is intended to support.
 
-[View the Bank Marketing Prediction repository]
-https://github.com/edwardobengbotah/bank-marketing-ml.git
+**Bank Marketing Prediction Repository:** https://github.com/edwardobengbotah/bank-marketing-ml.git
 
 ---
 
@@ -96,16 +95,16 @@ Grounded Answer + Sources
 
 #### What I built
 
-- Created a Python ingestion pipeline for **unstructured PDF policy documents**.
+- Created a Python ingestion pipeline for unstructured PDF policy documents.
 - Extracted policy text while retaining document and page-level metadata for traceability.
 - Split documents into overlapping chunks to create searchable units of information.
-- Generated semantic embeddings using **Sentence Transformers**.
+- Generated semantic embeddings using Sentence Transformers.
 - Implemented vector similarity search to retrieve policy passages based on semantic meaning rather than exact keyword matching.
-- Integrated a locally hosted **Large Language Model through Ollama**.
-- Developed the user interface using **Streamlit**.
+- Integrated a locally hosted Large Language Model through Ollama.
+- Developed the user interface using Streamlit.
 - Engineered prompts instructing the LLM to answer using only retrieved policy evidence.
 - Returned the underlying source documents and page information alongside generated responses.
-- Used **Git and GitHub** for version control, documentation and reproducibility.
+- Used Git and GitHub for version control, documentation and reproducibility.
 
 #### Responsible AI and grounding
 
@@ -163,10 +162,9 @@ Important design decisions include:
 - evaluation
 - appropriate refusal behaviour
 
-It reinforced the importance of evaluating **retrieval and generation separately**. An incorrect answer may result from retrieving the wrong evidence or from the LLM incorrectly interpreting relevant evidence, and the two problems require different solutions.
+It reinforced the importance of evaluating retrieval and generation separately. An incorrect answer may result from retrieving the wrong evidence or from the LLM incorrectly interpreting relevant evidence, and the two problems require different solutions.
 
-[View the Banking Policy / Knowledge Assistant repository]
-https://github.com/edwardobengbotah/bank-policy-knowledge-assistant-ml.git
+**Banking Policy / Knowledge Assistant Repository:** https://github.com/edwardobengbotah/bank-policy-knowledge-assistant-ml.git
 
 ---
 
@@ -215,5 +213,4 @@ Together, these projects have allowed me to develop practical experience across 
 
 ---
 
-[GitHub Profile]
-https://github.com/edwardobengbotah
+**GitHub Profile:** https://github.com/edwardobengbotah
