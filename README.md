@@ -51,7 +51,8 @@ Rather than treating modelling as simply fitting an algorithm, I considered:
 
 This reinforced that a technically sophisticated model is not automatically the best solution. Model choice and evaluation need to reflect the underlying problem and the decision the model is intended to support.
 
-[View the Bank Marketing Prediction repository]https://github.com/edwardobengbotah/bank-marketing-ml.git
+[View the Bank Marketing Prediction repository]
+https://github.com/edwardobengbotah/bank-marketing-ml.git
 
 ---
 
@@ -164,7 +165,8 @@ Important design decisions include:
 
 It reinforced the importance of evaluating **retrieval and generation separately**. An incorrect answer may result from retrieving the wrong evidence or from the LLM incorrectly interpreting relevant evidence, and the two problems require different solutions.
 
-[View the Banking Policy / Knowledge Assistant repository]https://github.com/edwardobengbotah/bank-policy-knowledge-assistant-ml.git
+[View the Banking Policy / Knowledge Assistant repository]
+https://github.com/edwardobengbotah/bank-policy-knowledge-assistant-ml.git
 
 ---
 
@@ -213,4 +215,5 @@ Together, these projects have allowed me to develop practical experience across 
 
 ---
 
-[GitHub Profile]https://github.com/edwardobengbotah
+[GitHub Profile]
+https://github.com/edwardobengbotah
