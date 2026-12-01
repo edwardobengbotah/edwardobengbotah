@@ -164,7 +164,7 @@ Important design decisions include:
 
 It reinforced the importance of evaluating retrieval and generation separately. An incorrect answer may result from retrieving the wrong evidence or from the LLM incorrectly interpreting relevant evidence, and the two problems require different solutions.
 
-**Banking Policy / Knowledge Assistant Repository:** https://github.com/edwardobengbotah/bank-policy-knowledge-assistant-ml.git
+**Banking Policy / Knowledge Assistant Repository:** https://github.com/edwardobengbotah/bank-policy-assistant-ml.git
 
 ---
 
